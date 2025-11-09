@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI Calendar Agent//
+BEGIN:VEVENT
+SUMMARY:Upcoming Flight Alert: Delta DE124
+DTSTART:20251120T020000Z
+DTEND:20251120T020000Z
+DTSTAMP:20251106T172332Z
+UID:1762449812.349958@llm-agent
+DESCRIPTION:Travel across continents! Delta Flight DE124 from Singapore to
+  New York departs 2025-11-20 10 AM. Check-in: https://www.delta.com/book/D
+ E124
+END:VEVENT
+END:VCALENDAR
